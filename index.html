@@ -1,41 +1,229 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Grupo Parroquial de la Amargura de SaludCraft. San Juan de la Palma.">
-<title>Grupo Parroquial de la Amargura | SaludCraft</title>
-<style>
-:root{--plum:#281b2d;--plum2:#39263f;--gold:#c6a96a;--cream:#f4efe5;--ink:#211b22}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
-header{background:var(--plum);color:var(--cream);position:sticky;top:0;z-index:5;border-bottom:1px solid #806c49}
-nav{max-width:1100px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-size:15px;letter-spacing:2px;color:var(--gold);font-weight:bold;text-decoration:none}
-nav .links{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--cream);text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(25,15,29,.92),rgba(25,15,29,.45)),url('images/portada.jpg') center/cover,var(--plum2);display:grid;place-items:center;text-align:center;color:white;padding:70px 20px}
-.hero-inner{max-width:850px}.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-size:12px}
-h1{font-size:clamp(38px,7vw,72px);line-height:1.04;margin:14px 0;color:#f4e8cc;font-weight:normal}
-.hero p{font-size:19px;max-width:650px;margin:18px auto 28px}.button{display:inline-block;border:1px solid var(--gold);padding:11px 20px;color:var(--gold);text-decoration:none;letter-spacing:1px;text-transform:uppercase;font-size:12px}
-section{max-width:1100px;margin:auto;padding:76px 22px}.section-head{text-align:center;margin-bottom:35px}.section-head small{color:#8c7041;letter-spacing:3px;text-transform:uppercase}.section-head h2{font-size:36px;font-weight:normal;color:var(--plum);margin:8px 0}.section-head p{max-width:700px;margin:0 auto;color:#625963}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.photo{min-height:330px;background:linear-gradient(135deg,#59445f,#241a28);border:7px solid white;box-shadow:0 8px 25px #211b221c;display:grid;place-items:center;text-align:center;color:#f4e8cc;padding:25px;background-size:cover;background-position:center}
-.photo span{background:#211722b8;padding:10px 14px;font-size:13px;letter-spacing:1px}.copy h3{color:var(--plum);font-size:25px;font-weight:normal}.copy p{color:#5d535f}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{background:white;padding:18px;box-shadow:0 5px 20px #211b2210}.card .photo{min-height:300px;box-shadow:none;border:0}.card h3{text-align:center;color:var(--plum);font-weight:normal;margin-bottom:4px}.card p{text-align:center;color:#665d67;margin-top:0;font-size:14px}
-.dark{background:var(--plum);color:var(--cream);max-width:none}.dark .section-head h2{color:#f4e8cc}.dark .section-head p{color:#d2c8d3}.dark .section-head small{color:var(--gold)}
-.timeline{max-width:760px;margin:auto;border-left:1px solid var(--gold);padding-left:25px}.event{padding:0 0 24px;position:relative}.event:before{content:"";position:absolute;left:-31px;top:9px;width:11px;height:11px;background:var(--gold);border-radius:50%}.event h3{margin:0;color:var(--gold);font-weight:normal}.event p{margin:4px 0;color:#e0d7e1}
-.board{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.person{background:white;text-align:center;padding:22px 12px;border-top:3px solid var(--gold)}.person strong{display:block;color:var(--plum);font-weight:normal;font-size:18px}.person span{font-size:13px;color:#786d79}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery .photo{min-height:190px}
-footer{background:#1b1420;color:#d9d0dc;text-align:center;padding:30px 20px;font-size:13px}footer strong{color:var(--gold);font-weight:normal;letter-spacing:2px}
-@media(max-width:720px){nav{align-items:flex-start;flex-direction:column}nav .links{gap:12px}.hero{min-height:500px}.split,.cards{grid-template-columns:1fr}.board{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}section{padding:55px 18px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24112f">
+  <meta name="description" content="Web oficial del Grupo Parroquial de la Amargura, con sede en la Iglesia de San Juan de la Palma de SaludCraft.">
+  <title>Grupo Parroquial de la Amargura</title>
+  <style>
+    :root {
+      --morado: #24112f;
+      --morado2: #3a2050;
+      --dorado: #c5a45b;
+      --crema: #f5f0e7;
+      --texto: #302638;
+      --blanco: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--texto); background: var(--crema);
+      font-family: Georgia, "Times New Roman", serif; line-height: 1.7;
+    }
+    a { color: inherit; }
+    header {
+      color: var(--blanco); background: linear-gradient(135deg, rgba(36,17,47,.96), rgba(58,32,80,.92)),
+        url("images/portada.jpg") center/cover;
+      min-height: 560px; display: flex; flex-direction: column;
+    }
+    nav {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px;
+      padding: 18px 5%; border-bottom: 1px solid rgba(197,164,91,.35);
+      background: rgba(20,10,27,.45);
+    }
+    nav a { text-decoration: none; color: #f8efd9; font-size: .95rem; }
+    nav a:hover { color: var(--dorado); }
+    .hero {
+      max-width: 1000px; width: 90%; margin: auto; padding: 80px 0 95px;
+      text-align: center;
+    }
+    .escudo {
+      width: 118px; height: 118px; object-fit: contain; margin-bottom: 22px;
+      border-radius: 50%; background: rgba(255,255,255,.08); padding: 8px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 4.3rem); line-height: 1.12;
+      color: #f0d99e; margin: 0 auto 18px; letter-spacing: .03em;
+      text-transform: uppercase;
+    }
+    .hero p { font-size: 1.15rem; max-width: 760px; margin: 12px auto; }
+    .lema { color: #e7d3a4; font-style: italic; font-size: 1.2rem !important; }
+    .sede { color: #e5dce9; }
+    main { max-width: 1100px; width: 90%; margin: auto; }
+    section { padding: 68px 0; border-bottom: 1px solid rgba(58,32,80,.15); }
+    h2 {
+      color: var(--morado); font-size: clamp(1.8rem, 4vw, 2.5rem);
+      text-align: center; margin: 0 0 12px;
+    }
+    .intro { max-width: 800px; text-align: center; margin: 0 auto 35px; }
+    h3 { color: var(--morado2); margin: 0 0 8px; font-size: 1.35rem; }
+    h4 { color: var(--morado2); margin: 22px 0 6px; }
+    .ornamento { width: 82px; height: 2px; background: var(--dorado); margin: 15px auto 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
+    .card {
+      background: var(--blanco); border: 1px solid rgba(197,164,91,.55);
+      padding: 22px; box-shadow: 0 8px 24px rgba(36,17,47,.06);
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .photo {
+      width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;
+      background: #e6dfd4; margin-bottom: 16px;
+    }
+    .placeholder {
+      aspect-ratio: 4/3; display: grid; place-items: center; text-align: center;
+      color: #6d6071; background: linear-gradient(135deg,#e8e0d5,#d8cddc);
+      margin-bottom: 16px; padding: 20px; font-style: italic;
+    }
+    .date {
+      display: inline-block; color: var(--morado); background: #efe5cc;
+      border-left: 3px solid var(--dorado); padding: 8px 13px; margin: 6px 0;
+    }
+    .rule {
+      background: var(--blanco); border-left: 4px solid var(--dorado);
+      padding: 18px 22px; margin: 18px 0;
+    }
+    ul { padding-left: 22px; }
+    .pending { color: #756879; font-style: italic; }
+    .seal {
+      text-align: center; color: var(--morado); background: #eee5d3;
+      padding: 28px; margin-top: 24px; font-style: italic;
+    }
+    footer {
+      text-align: center; background: var(--morado); color: #eee5d3;
+      padding: 35px 5%; margin-top: 20px;
+    }
+    footer strong { color: #e5c985; }
+    .toplink { display: inline-block; margin-top: 12px; color: #e5c985; }
+    @media (max-width: 600px) {
+      header { min-height: 500px; }
+      nav { gap: 8px 14px; }
+      nav a { font-size: .87rem; }
+      section { padding: 48px 0; }
+    }
+  </style>
 </head>
-<body>
-<header><nav><a class="brand" href="#inicio">✦ AMARGURA · SALUDCRAFT</a><div class="links"><a href="#historia">Historia</a><a href="#titulares">Titulares</a><a href="#cultos">Cultos</a><a href="#junta">Junta</a><a href="#galeria">Galería</a></div></nav></header>
+<body id="inicio">
+<header>
+  <nav aria-label="Navegación principal">
+    <a href="#historia">Historia</a>
+    <a href="#titulares">Titulares</a>
+    <a href="#cultos">Cultos</a>
+    <a href="#reglas">Libro de Reglas</a>
+    <a href="#junta">Junta</a>
+    <a href="#patrimonio">Patrimonio</a>
+  </nav>
+  <div class="hero">
+    <img class="escudo" src="images/escudo.png" alt="Escudo corporativo" onerror="this.style.display='none'">
+    <h1>Grupo Parroquial<br>de la Amargura</h1>
+    <p class="lema">«Bajo el silencio de Cristo, la Amargura de su Madre»</p>
+    <p class="sede">Iglesia de San Juan de la Palma · SaludCraft</p>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="inicio"><div class="hero-inner"><div class="eyebrow">Grupo Parroquial · SaludCraft</div><h1>Grupo Parroquial<br>de la Amargura</h1><p>Fe, devoción y hermandad junto a nuestros Sagrados Titulares, desde la Iglesia de San Juan de la Palma.</p><a class="button" href="#historia">Conócenos</a></div></section>
-<section id="historia"><div class="section-head"><small>Nuestra comunidad</small><h2>Historia</h2><p>Una hermandad de fe y convivencia nacida en el universo de SaludCraft.</p></div><div class="split"><div class="photo" style="background-image:linear-gradient(#241a2840,#241a2840),url('images/iglesia.jpg')"><span>FOTOGRAFÍA DE SAN JUAN DE LA PALMA</span></div><div class="copy"><h3>Una misma devoción, una nueva comunidad</h3><p>El Grupo Parroquial de la Amargura tiene su sede en la Iglesia de San Juan de la Palma, recreada en el servidor SaludCraft. Inspirado en la tradición cofrade sevillana, el grupo reúne a sus miembros en torno a la devoción a Nuestro Padre Jesús del Silencio y María Santísima de la Amargura.</p><p><em>Añadid aquí vuestra fecha de fundación y los momentos más importantes de vuestra historia.</em></p></div></div></section>
-<section class="dark" id="titulares"><div class="section-head"><small>Devoción y tradición</small><h2>Nuestros Sagrados Titulares</h2><p>Inspirados en los titulares de la Hermandad de la Amargura de Sevilla.</p></div><div class="cards"><article class="card"><div class="photo" style="background-image:url('images/jesus-silencio.jpg')"><span>AÑADIR IMAGEN DEL TITULAR</span></div><h3>Nuestro Padre Jesús del Silencio</h3><p>En el Desprecio de Herodes</p></article><article class="card"><div class="photo" style="background-image:url('images/virgen-amargura.jpg')"><span>AÑADIR IMAGEN DEL TITULAR</span></div><h3>María Santísima de la Amargura</h3><p>Reina y Madre de nuestra devoción</p></article></div></section>
-<section id="cultos"><div class="section-head"><small>Vida de hermandad</small><h2>Cultos y procesiones</h2><p>Celebraciones, actos y momentos de encuentro del grupo parroquial.</p></div><div class="timeline"><div class="event"><h3>Santa Misa</h3><p>Fecha y horario por anunciar.</p></div><div class="event"><h3>Actos de Cuaresma</h3><p>Información próximamente.</p></div><div class="event"><h3>Salida procesional</h3><p>Itinerario y fecha pendientes de publicación.</p></div></div></section>
-<section class="dark" id="junta"><div class="section-head"><small>Organización</small><h2>Junta de gobierno</h2><p>Personas al servicio del grupo parroquial.</p></div><div class="board"><div class="person"><strong>[Nombre]</strong><span>Hermano/a Mayor</span></div><div class="person"><strong>[Nombre]</strong><span>Teniente Hermano/a Mayor</span></div><div class="person"><strong>[Nombre]</strong><span>Secretario/a</span></div><div class="person"><strong>[Nombre]</strong><span>Mayordomo/a</span></div><div class="person"><strong>[Nombre]</strong><span>Prioste</span></div><div class="person"><strong>[Nombre]</strong><span>Diputado/a de cultos</span></div></div></section>
-<section id="galeria"><div class="section-head"><small>Recuerdos</small><h2>Galería</h2><p>Imágenes de nuestra sede, titulares, cultos y procesiones en SaludCraft.</p></div><div class="gallery"><div class="photo" style="background-image:url('images/galeria-1.jpg')"><span>GALERÍA 1</span></div><div class="photo" style="background-image:url('images/galeria-2.jpg')"><span>GALERÍA 2</span></div><div class="photo" style="background-image:url('images/galeria-3.jpg')"><span>GALERÍA 3</span></div></div></section>
-</main><footer><strong>GRUPO PARROQUIAL DE LA AMARGURA</strong><br>San Juan de la Palma · SaludCraft<br><span>Web comunitaria no oficial · Inspirada en la tradición cofrade sevillana</span></footer>
-</body></html>
+  <section id="historia">
+    <h2>Nuestra historia</h2><div class="ornamento"></div>
+    <p>El Grupo Parroquial de la Amargura, establecido en la Iglesia de San Juan de la Palma del servidor SaludCraft, fue fundado oficialmente el <strong>23 de diciembre de 2026</strong>, fecha en la que el Arzobispo de SaludCraft aprobó su fundación.</p>
+    <p>La corporación nace con el propósito de fomentar la devoción a sus Sagrados Titulares, promover la vida religiosa y fortalecer los lazos de hermandad entre sus miembros, inspirándose en la tradición cofrade sevillana.</p>
+    <p>La Iglesia de San Juan de la Palma constituye su sede y el centro de su vida parroquial, siendo el lugar de celebración de sus cultos y actos corporativos.</p>
+    <div class="grid">
+      <div class="card"><h3>Fundación</h3><p class="date">23 de diciembre de 2026</p><p>Aprobación de la fundación del Grupo Parroquial por el Arzobispo de SaludCraft.</p></div>
+      <div class="card"><h3>Libro de Reglas</h3><p class="date">30 de octubre de 2026</p><p>Aprobación del Libro de Reglas por el Arzobispo de SaludCraft, D. Asier Techada Lancha.</p></div>
+    </div>
+  </section>
+
+  <section id="titulares">
+    <h2>Nuestros Sagrados Titulares</h2><div class="ornamento"></div>
+    <p class="intro">Cuatro advocaciones que inspiran la vida espiritual de nuestra corporación.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="placeholder">Fotografía de Nuestro Padre Jesús del Silencio</div>
+        <h3>Nuestro Padre Jesús del Silencio en el Desprecio de Herodes</h3>
+        <p>Representa el pasaje evangélico en el que Jesús comparece ante el rey Herodes. Su advocación invita a contemplar el silencio de Cristo ante las burlas, el desprecio y la injusticia, recordándonos su humildad y entrega.</p>
+      </article>
+      <article class="card">
+        <div class="placeholder">Fotografía de María Santísima de la Amargura</div>
+        <h3>María Santísima de la Amargura</h3>
+        <p>Bajo esta advocación veneramos a la Santísima Virgen María en su profundo dolor por el sufrimiento de su Hijo. Su nombre nos recuerda la amargura que atravesó su corazón durante la Pasión de Nuestro Señor.</p>
+      </article>
+      <article class="card">
+        <div class="placeholder">Fotografía de San Juan Evangelista</div>
+        <h3>San Juan Evangelista</h3>
+        <p>Discípulo amado de Jesús, es recordado por su fidelidad a Cristo y por acompañar a la Virgen María en los momentos de la Pasión. Es ejemplo de amor, lealtad y entrega.</p>
+      </article>
+      <article class="card">
+        <div class="placeholder">Fotografía de Santa Ángela de la Cruz</div>
+        <h3>Santa Ángela de la Cruz</h3>
+        <p>Fundadora de la Compañía de las Hermanas de la Cruz, dedicó su vida al servicio de los pobres, enfermos y necesitados. Su ejemplo representa la humildad, la caridad cristiana y la entrega desinteresada al prójimo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="cultos">
+    <h2>Cultos y actos</h2><div class="ornamento"></div>
+    <p class="intro">La vida religiosa del Grupo Parroquial se desarrolla en torno a sus Sagrados Titulares, conforme a lo establecido en el Libro de Reglas.</p>
+    <h3>Regla 16 – Cultos fijos</h3>
+    <div class="rule">
+      <h4>En honor a Nuestro Padre Jesús del Silencio</h4>
+      <ul>
+        <li>Anualmente, durante la Cuaresma, Solemne Quinario o Triduo.</li>
+        <li>Solemne Besapié durante el primer viernes, sábado y domingo de Cuaresma.</li>
+      </ul>
+      <h4>En honor a María Santísima de la Amargura</h4>
+      <ul>
+        <li>Anualmente, durante la Cuaresma, Solemne Triduo, Quinario o Septenario.</li>
+        <li>Solemne Besamanos durante el viernes, sábado y domingo más próximos al 15 de septiembre, festividad de Nuestra Señora de los Dolores.</li>
+      </ul>
+      <h4>Santa Misa semanal</h4>
+      <p>Todos los viernes del año se celebrará la Santa Misa.</p>
+    </div>
+    <h3>Regla 17 – Cultos extraordinarios</h3>
+    <div class="rule">
+      <p>En caso de celebrarse otros cultos extraordinarios no fijados en el Libro de Reglas, estos deberán contar con la aprobación de la Archidiócesis de la ciudad. Los hermanos serán informados con la suficiente antelación para facilitar su presencia en dichos actos.</p>
+    </div>
+  </section>
+
+  <section id="reglas">
+    <h2>Nuestro Libro de Reglas</h2><div class="ornamento"></div>
+    <p>El Grupo Parroquial de la Amargura se rige por su propio Libro de Reglas, documento fundamental que recoge las normas, principios y disposiciones que regulan la vida espiritual, organizativa y corporativa de nuestra institución.</p>
+    <p>El Libro de Reglas fue aprobado el <strong>30 de octubre de 2026</strong> por el Arzobispo de SaludCraft, <strong>D. Asier Techada Lancha</strong>. Posteriormente, el <strong>23 de diciembre de 2026</strong>, fue aprobada la fundación oficial del Grupo Parroquial.</p>
+    <div class="rule"><h3>Regla 16 – Cultos fijos</h3><p>Establece los cultos internos que la corporación celebra anualmente en honor a sus Titulares y la Santa Misa de los viernes.</p></div>
+    <div class="rule"><h3>Regla 17 – Cultos extraordinarios</h3><p>Regula la celebración de cultos extraordinarios aprobados por la Archidiócesis y la comunicación previa a los hermanos.</p></div>
+    <div class="rule"><h3>Regla 22 – Cargos</h3><p>Establece la Junta de Gobierno, integrada por hasta seis miembros y los cargos de obligada cobertura.</p></div>
+    <div class="seal">El cumplimiento del Libro de Reglas constituye un compromiso de todos los miembros de la corporación.</div>
+  </section>
+
+  <section id="junta">
+    <h2>Junta de Gobierno</h2><div class="ornamento"></div>
+    <p>De conformidad con lo establecido en la Regla 22 de nuestro Libro de Reglas, la Junta de Gobierno estará integrada por hasta seis miembros, correspondiendo a cada uno de ellos uno de los cargos de obligada cobertura.</p>
+    <div class="grid">
+      <div class="card"><h3>Hermano Mayor</h3><p>Jesús Rojas Bermejo</p></div>
+      <div class="card"><h3>Consiliario</h3><p class="pending">Pendiente de designación</p></div>
+      <div class="card"><h3>Secretario</h3><p class="pending">Pendiente de designación</p></div>
+      <div class="card"><h3>Prioste</h3><p class="pending">Pendiente de designación</p></div>
+      <div class="card"><h3>Diputado Mayor de Gobierno</h3><p class="pending">Pendiente de designación</p></div>
+      <div class="card"><h3>Clavero</h3><p class="pending">Pendiente de designación</p></div>
+    </div>
+  </section>
+
+  <section id="patrimonio">
+    <h2>Patrimonio y enseres</h2><div class="ornamento"></div>
+    <p class="intro">Este apartado estará dedicado a dar a conocer el patrimonio artístico, litúrgico y procesional del Grupo Parroquial.</p>
+    <div class="grid">
+      <div class="card"><h3>Escudo corporativo</h3><p>El Grupo Parroquial adopta como escudo corporativo el de la Hermandad de la Amargura de Sevilla, cuyo uso, según la documentación de la corporación, fue aprobado por el Arzobispado de SaludCraft.</p><p class="pending">Fotografía del escudo pendiente de incorporar.</p></div>
+      <div class="card"><h3>Insignias y enseres</h3><p class="pending">Este apartado se completará conforme se incorporen insignias y enseres al patrimonio del Grupo Parroquial.</p></div>
+      <div class="card"><h3>Pasos procesionales</h3><p class="pending">Información pendiente de completar.</p></div>
+      <div class="card"><h3>Galería</h3><p class="pending">Próximamente se incorporarán fotografías de la Iglesia de San Juan de la Palma, los Titulares y los actos de la corporación.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>Grupo Parroquial de la Amargura</strong>
+  <p>Iglesia de San Juan de la Palma · SaludCraft</p>
+  <p class="lema">«Bajo el silencio de Cristo, la Amargura de su Madre»</p>
+  <a class="toplink" href="#inicio">Volver al inicio ↑</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Coloca aquí las imágenes de tu página para sustituir los espacios reservados.
+
+Nombres previstos:
+- portada.jpg       (imagen de fondo de la cabecera; opcional)
+- escudo.png        (escudo corporativo; opcional)
+
+Las cuatro tarjetas de titulares muestran actualmente espacios reservados. Cuando tengas fotografías,
+puedes sustituir cada <div class="placeholder"> del index.html por:
+<img class="photo" src="images/nombre-de-tu-foto.jpg" alt="Descripción de la imagen">
+
+No hace falta subir imágenes ahora; la página funciona sin ellas.
